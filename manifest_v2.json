@@ -3,7 +3,7 @@
     "id": "io.github.fovikhao2010.breakout",
     "restype": "quick_app",
     "name": "星芽打砖块",
-    "description": "星芽打砖块——糖果星空里打砖块！左右滑动挡板接住金星球，打碎红橙青紫糖果砖，爱心砖掉生命、宝石砖双倍分，5 种布局循环过关、球速逐关加快。运行流畅，专为手表设计。\n\n【免费说明】本应用免费使用，无需激活码，安装后即可完整游玩。\n\n【原创说明】本应用名称、星芽小精灵形象及全部美术素材均为作者原创，未使用任何第三方 IP 的形象、名称或商标。",
+    "description": "星芽打砖块——糖果星空里打砖块！左右滑动挡板接住金星球，打碎红橙青紫糖果砖，爱心砖掉生命、宝石砖双倍分，5 种布局循环过关、球速逐关加快。运行流畅，专为手表设计。现已适配小米手环 9 / 9 Pro / 10 / 10 Pro / 11，REDMI Watch 6 同样可用。本应用免费开放，下载即可畅玩，无需激活。\n\n【原创说明】本应用名称、星芽小精灵形象及全部美术素材均为作者原创，未使用任何第三方 IP 的形象、名称或商标。",
     "preview": [
       "media/preview2.webp",
       "media/preview3.webp",
@@ -34,6 +34,31 @@
           "content": "品牌更名为星芽打砖块，图标与界面形象换为原创星芽小精灵，功能不变。"
         }
       ]
+    },
+    "xmb10": {
+      "version": "1.3.0",
+      "file_name": "downloads/breakout-v1.3.0-xmb10-xmb11.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "1.3.0",
+      "file_name": "downloads/breakout-v1.3.0-xmb9p-xmb10p.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "1.3.0",
+      "file_name": "downloads/breakout-v1.3.0-xmb10-xmb11.rpk",
+      "versionCode": 4
+    },
+    "xmb9": {
+      "version": "1.3.0",
+      "file_name": "downloads/breakout-v1.3.0-xmb9.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "1.3.0",
+      "file_name": "downloads/breakout-v1.3.0-xmb9p-xmb10p.rpk",
+      "versionCode": 4
     }
   },
   "ext": {}
