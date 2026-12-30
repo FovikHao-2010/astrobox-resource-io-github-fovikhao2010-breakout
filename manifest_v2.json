@@ -3,9 +3,8 @@
     "id": "io.github.fovikhao2010.breakout",
     "restype": "quick_app",
     "name": "星芽打砖块",
-    "description": "星芽打砖块——糖果星空里打砖块！左右滑动挡板接住金星球，打碎红橙青紫糖果砖，爱心砖掉生命、宝石砖双倍分，5 种布局循环过关、球速逐关加快。运行流畅，专为手表设计。\n\n【付费说明】本应用售价 ¥3。购买方式：点本页链接表单里的「购买激活码」，在爱发电购买 8 位激活码，在手表上输入激活码解锁，一码一机（换表/重装无法激活时联系作者解绑）。未激活可先试玩 30 秒，每次打开可试玩一次。激活需要手表连接手机蓝牙联网一次，激活成功后离线也能玩。\n\n【原创说明】本应用名称、星芽小精灵形象及全部美术素材均为作者原创，未使用任何第三方 IP 的形象、名称或商标。",
+    "description": "星芽打砖块——糖果星空里打砖块！左右滑动挡板接住金星球，打碎红橙青紫糖果砖，爱心砖掉生命、宝石砖双倍分，5 种布局循环过关、球速逐关加快。运行流畅，专为手表设计。\n\n【免费说明】本应用免费使用，无需激活码，安装后即可完整游玩。\n\n【原创说明】本应用名称、星芽小精灵形象及全部美术素材均为作者原创，未使用任何第三方 IP 的形象、名称或商标。",
     "preview": [
-      "media/preview1.webp",
       "media/preview2.webp",
       "media/preview3.webp",
       "media/preview-ip.png"
@@ -19,19 +18,17 @@
       }
     ]
   },
-  "links": [
-    {
-      "title": "购买激活码",
-      "url": "https://ifdian.net/item/783707bc02a011f2888d52540083324c",
-      "icon": "shopping-cart"
-    }
-  ],
+  "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/xingya-breakout-v1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.1.0",
+      "file_name": "downloads/xingya-breakout-v1.1.0.rpk",
+      "versionCode": 3,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "改为免费使用，无需激活码，安装后即可完整游玩。"
+        },
         {
           "version": "1.0.1",
           "content": "品牌更名为星芽打砖块，图标与界面形象换为原创星芽小精灵，功能不变。"
