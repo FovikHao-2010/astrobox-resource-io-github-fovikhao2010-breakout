@@ -3,14 +3,14 @@
     "id": "io.github.fovikhao2010.breakout",
     "restype": "quick_app",
     "name": "星芽打砖块",
-    "description": "星芽打砖块——糖果星空里打砖块！左右滑动挡板接住金星球，打碎红橙青紫糖果砖，爱心砖掉生命、宝石砖双倍分，5 种布局循环过关、球速逐关加快。运行流畅，专为手表设计。现已适配小米手环 9 / 9 Pro / 10 / 10 Pro / 11，REDMI Watch 6 同样可用。本应用免费开放，下载即可畅玩，无需激活。\n\n【原创说明】本应用名称、星芽小精灵形象及全部美术素材均为作者原创，未使用任何第三方 IP 的形象、名称或商标。",
+    "description": "星芽打砖块——糖果星空里打砖块！左右滑动挡板接住金星球，打碎红橙青紫糖果砖，爱心砖掉生命、宝石砖双倍分，5 种布局循环过关、球速逐关加快。运行流畅，专为手表设计。现已适配小米手环 9 / 9 Pro / 10 / 10 Pro / 11，REDMI Watch 6 同样可用。本应用免费开放，下载即可畅玩，无需激活。\n\n【原创说明】本应用名称、星芽小精灵形象及全部美术素材均为作者原创，未使用任何第三方 IP 的形象、名称或商标。\n\n不懂的进群问，群号1142218544。",
     "preview": [
       "media/preview2.webp",
       "media/preview3.webp",
       "media/preview-ip.png"
     ],
     "icon": "media/icon.webp",
-    "cover": "media/cover-v16.webp",
+    "cover": "media/cover-v22-breakout.png",
     "author": [
       {
         "name": "z6wnhnr27s",
